@@ -1,0 +1,106 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+    padding: 40px;
+    margin: 0;
+}
+
+#app {
+    max-width: 600px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.formulario {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+#nueva-tarea {
+    flex: 1;
+    padding: 10px;
+    border: 1px #ccc solid;
+    border-radius: 6px;
+}
+
+#agregar-btn {
+    padding: 10px 16px;
+    background-color: #4caf50;
+    border: none;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#agregar-btn:hover {
+    background-color: #45a045;
+}
+
+.tarea {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #ccc;
+    border-bottom: 1px solid #eee;
+    border-radius: 6px;
+    margin-bottom: 10px;
+    transition: background 0.3s ease;
+}
+
+.tarea.completada {
+    background-color: #4aed1a;
+}
+
+.botones {
+    display: flex;
+    gap: 5px;
+}
+
+.btn {
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-completar {
+    background-color: #2798f5;
+}
+
+.btn-eliminar {
+    background-color: #ff0000;
+}
+
+#error, .error{
+    color: #c0392b;
+    font-size: 0.8;
+}
+
+.oculto {
+    display: none;
+}
+
+#resumen {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    font-size: 1rem;
+    color: #333;
+}
+
+
+.completada {
+
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Document</title>
+</head>
+<body>
+    <div id="app">
+        <h1>📚 GESTOR DE TAREAS</h1>
+
+        <div class="formulario">
+            <input onkeydown="validadorEnter()" type="text" id="nueva-tarea" placeholder="Escribe una nueva tarea...">
+            <button id="agregar-btn" onkeydown="validadorEnter()">Agregar</button>
+        </div>
+
+        <p id="mensaje-error" class="error oculto">⚠️ Tarea invalida o duplicada.</p>
+
+        <ul id="lista-tareas">
+    
+        </ul>
+
+        <div id="resumen">
+            <span>Total: <strong id="total">0</strong></span>
+            <span>Completadas: <strong id="completadas">0</strong></span>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
